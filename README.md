@@ -2,8 +2,8 @@
 
 Eine Frage-Antwort-Plattform für Entwickler:innen im Stil von Stack Overflow: Fragen stellen, mit Code-Beispielen antworten, abstimmen, Fragen speichern und nach Tags oder Personen suchen.
 
-> **Tutorial-Projekt, nachgebaut nach dem Next.js-Kurs von JS Mastery.**
-> Aufbau, Design und Grundfunktionen stammen aus dem Kurs ([JS Mastery](https://jsmastery.com/)).
+> **Tutorial-Projekt, nachgebaut nach einem Next.js-Kurs.**
+> Aufbau, Design und Grundfunktionen stammen aus dem Kurs.
 > Ich habe die App Schritt für Schritt nachprogrammiert, um Next.js, Server Actions, MongoDB und Authentifizierung zu lernen.
 
 **Live-Demo:** [stack-overflow-next14-nu.vercel.app](https://stack-overflow-next14-nu.vercel.app)
@@ -94,5 +94,5 @@ Der Editor TinyMCE ist selbst gehostet (`public/tinymce`, GPL-Lizenz mit `licens
 
 ## Credits
 
-- Kurs und Design-Vorlage: [JS Mastery](https://jsmastery.com/)
+- Aufbau und Design-Vorlage stammen aus dem Kurs
 - Icons und Bilder in `public/assets` stammen aus den Kursmaterialien
